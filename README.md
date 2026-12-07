@@ -122,7 +122,7 @@ uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
 
 | URL | Description |
 |---|---|
-| `http://127.0.0.1:8000` | 🎓 AuraSMS Web Application |
+| `http://127.0.0.1:8000` |  AuraSMS Web Application |
 
 > **Note:** On first startup, the database is automatically created and seeded with sample courses, tasks, skill goals, and routine logs so you can explore all features immediately.
 
@@ -197,9 +197,8 @@ This project is licensed under the **MIT License**
 
 <div align="center">
 
-Built with 💜 by **Hazam Liaqat**
 
-*AuraSMS — Because every student deserves a smarter semester.*
+*AuraSMS: Because every student deserves a smarter semester.*
 
 </div>
 
