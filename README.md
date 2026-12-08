@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://img.shields.io/badge/AuraSMS-Student%20Management%20System-6C63FF?style=for-the-badge&logo=graduation-cap&logoColor=white" alt="AuraSMS Banner"/>
-
 # 🎓 AuraSMS
 **A full-stack, AI-powered academic companion built with FastAPI & Vanilla JS**
 
@@ -15,7 +13,6 @@
 <a href="https://github.com/xerj-org/xerj"><img src="./assets/badges/xerj-corpus-hub-selected.svg" alt="XERJ Corpus Hub, Nov 2026: Selected Repository" height="64"/></a>
 <a href="https://github.com/xerj-org/xerj"><img src="./assets/badges/open-source-contribution.svg" alt="Open source contribution: Worked Reference for AI Agents" height="64"/></a>
 
-> *Track courses. Manage tasks. Log routines. Let AI optimize your schedule and recommend the skills that matter most for your career.*
 
 </div>
 
