@@ -12,6 +12,9 @@
 [![Chart.js](https://img.shields.io/badge/Chart.js-Analytics-FF6384?style=flat-square&logo=chart.js&logoColor=white)](https://www.chartjs.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](./LICENSE)
 
+<a href="https://github.com/xerj-org/xerj"><img src="./assets/badges/xerj-corpus-hub-selected.svg" alt="XERJ Corpus Hub, Nov 2026: Selected Repository" height="64"/></a>
+<a href="https://github.com/xerj-org/xerj"><img src="./assets/badges/open-source-contribution.svg" alt="Open source contribution: Worked Reference for AI Agents" height="64"/></a>
+
 > *Track courses. Manage tasks. Log routines. Let AI optimize your schedule and recommend the skills that matter most for your career.*
 
 </div>
@@ -26,6 +29,10 @@ A **premium, AI-powered Student Management System** designed for Students, featu
 - 🔔 **Smart Notifications** — Deadline alerts, productivity nudges, study streaks
 - 📈 **Weekly Reports** — Comprehensive academic performance summaries
 - 🎨 **Glassmorphism UI** — Premium dark-mode dashboard with Chart.js visualisations
+
+##  Recognition
+
+In November 2026, this repo's backend, database, analytics and ML engine rebuild was selected by [XERJ](https://github.com/xerj-org/xerj) for its public **Corpus Hub**: an open index of working code that AI coding agents check before writing their own. When a developer's agent hits a similar problem, it gets this implementation back as a worked reference, credited to the author and this repo under the MIT licence.
 
 ##  Tech Stack
 

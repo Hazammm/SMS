@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="262" height="64" viewBox="0 0 262 64" role="img" aria-label="XERJ CORPUS HUB · NOV 2026: Selected Repository">
+  <title>XERJ CORPUS HUB · NOV 2026: Selected Repository</title>
+  <rect x="1" y="1" width="260" height="62" rx="10" fill="#FFFFFF" stroke="#5B3FD6" stroke-width="2"/>
+  <g fill="none" stroke="#5B3FD6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 46c-6-4-8-11-6-18"/><path d="M42 46c6-4 8-11 6-18"/>
+    <path d="M17 41c-3 0-5-1-6-3 3-1 5 0 6 3z"/><path d="M15 34c-3-1-4-3-4-5 3 0 4 2 4 5z"/><path d="M16 27c-2-2-2-4-1-6 2 1 2 4 1 6z"/>
+    <path d="M47 41c3 0 5-1 6-3-3-1-5 0-6 3z"/><path d="M49 34c3-1 4-3 4-5-3 0-4 2-4 5z"/><path d="M48 27c2-2 2-4 1-6-2 1-2 4-1 6z"/>
+    <path d="M26 33l4 4 8-9"/>
+  </g>
+  <text x="62" y="25" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#5B3FD6">XERJ CORPUS HUB · NOV 2026</text>
+  <text x="62" y="46" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#1B1640">Selected Repository</text>
+</svg>
