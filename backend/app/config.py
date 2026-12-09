@@ -36,7 +36,9 @@ class DatabaseConfig:
 class CORSConfig:
     """Cross-Origin Resource Sharing settings."""
     allow_origins: list[str] = field(
-        default_factory=lambda: os.environ.get("SMS_CORS_ORIGINS", "*").split(",")
+        default_factory=lambda: [
+            o.strip() for o in os.environ.get("SMS_CORS_ORIGINS", "*").split(",") if o.strip()
+        ]
     )
     allow_methods: list[str] = field(
         default_factory=lambda: ["GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS"]
