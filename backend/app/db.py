@@ -3,8 +3,9 @@ from datetime import date, datetime, timedelta
 from sqlalchemy import create_engine, Column, Integer, Float, String, Text, Boolean
 from sqlalchemy.orm import declarative_base, sessionmaker
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATABASE_URL = f"sqlite:///{os.path.join(BASE_DIR, 'sms.db')}"
+from app.config import settings
+
+DATABASE_URL = settings.database.url
 
 engine = create_engine(DATABASE_URL, connect_args={"check_same_thread": False})
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
