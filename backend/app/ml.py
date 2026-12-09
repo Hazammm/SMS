@@ -2,6 +2,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 import numpy as np
 from datetime import date, datetime, timedelta
+from app.config import settings
 
 # Focus topics, courses, and skills corpus for TF-IDF content-based skill recommendation
 RECOMMENDATION_CORPUS = [
@@ -91,7 +92,10 @@ def recommend_skills(career_objective: str, num_recommendations: int = 3) -> lis
         text = f"{item['title']} {item['category']} {item['skills']} {item['description']}"
         corpus_texts.append(text)
         
-    vectorizer = TfidfVectorizer(stop_words='english')
+    vectorizer = TfidfVectorizer(
+        stop_words='english',
+        max_features=settings.ml.tfidf_max_features,
+    )
     tfidf_matrix = vectorizer.fit_transform(corpus_texts)
     
     objective_vector = vectorizer.transform([career_objective])
