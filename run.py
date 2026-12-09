@@ -32,6 +32,8 @@ def main():
 
     # Settings from .env reach the server process through os.environ
     load_dotenv(os.path.join(base_dir, ".env"))
+    host = os.environ.get("SMS_HOST", "127.0.0.1")
+    port = os.environ.get("SMS_PORT", "8000")
 
     # Path to venv python executable
     if sys.platform == "win32":
@@ -51,7 +53,7 @@ def main():
     
     try:
         # Run uvicorn in the backend folder so 'app.main:app' can be imported correctly
-        subprocess.run([python_exe, "-m", "uvicorn", "app.main:app", "--host", "127.0.0.1", "--port", "8000", "--reload"], cwd=backend_dir)
+        subprocess.run([python_exe, "-m", "uvicorn", "app.main:app", "--host", host, "--port", port, "--reload"], cwd=backend_dir)
     except KeyboardInterrupt:
         print("\nShutdown signal received. Exiting AuraSMS.")
         
