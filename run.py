@@ -47,8 +47,8 @@ def main():
         sys.exit(1)
         
     print(f"Using virtual environment Python at: {python_exe}")
-    print("Serving API and Static Frontend together on: http://127.0.0.1:8000")
-    print("API Documentation available at: http://127.0.0.1:8000/docs")
+    print(f"Serving API and Static Frontend together on: http://{host}:{port}")
+    print(f"API Documentation available at: http://{host}:{port}/docs")
     print("Press Ctrl+C to terminate...")
     
     try:
