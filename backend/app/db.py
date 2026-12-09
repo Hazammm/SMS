@@ -1,4 +1,3 @@
-import os
 from datetime import date, datetime, timedelta
 from sqlalchemy import create_engine, Column, Integer, Float, String, Text, Boolean
 from sqlalchemy.orm import declarative_base, sessionmaker
