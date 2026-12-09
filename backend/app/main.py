@@ -27,6 +27,7 @@ app = FastAPI(
     title="AuraSMS Student Management System API",
     description="FastAPI Backend with ML Skill Recommendations and Adaptive Schedule Optimization.",
     version="2.0.0",
+    debug=settings.debug,
     lifespan=lifespan
 )
 
